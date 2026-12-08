@@ -3,7 +3,7 @@
 A Machine Learning web application that predicts the selling price of used cars based on brand, model year, kilometers driven, fuel type, transmission, seller type, and ownership history.
 
 ## Live Demo
-- Deployed App: [Add your Streamlit Cloud URL here after deployment]
+- Deployed App: https://abdallah-car-price.streamlit.app
 
 ## Dataset
 - **Vehicle Dataset from CarDekho** (`CAR DETAILS FROM CAR DEKHO.csv`)
