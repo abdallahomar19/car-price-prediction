@@ -1,0 +1,57 @@
+{
+    "brands": [
+        "Ambassador",
+        "Audi",
+        "BMW",
+        "Chevrolet",
+        "Daewoo",
+        "Datsun",
+        "Fiat",
+        "Force",
+        "Ford",
+        "Honda",
+        "Hyundai",
+        "Isuzu",
+        "Jaguar",
+        "Jeep",
+        "Kia",
+        "Land",
+        "MG",
+        "Mahindra",
+        "Maruti",
+        "Mercedes-Benz",
+        "Mitsubishi",
+        "Nissan",
+        "OpelCorsa",
+        "Renault",
+        "Skoda",
+        "Tata",
+        "Toyota",
+        "Volkswagen",
+        "Volvo"
+    ],
+    "fuels": [
+        "CNG",
+        "Diesel",
+        "Electric",
+        "LPG",
+        "Petrol"
+    ],
+    "seller_types": [
+        "Dealer",
+        "Individual",
+        "Trustmark Dealer"
+    ],
+    "transmissions": [
+        "Automatic",
+        "Manual"
+    ],
+    "owners": [
+        "First Owner",
+        "Fourth & Above Owner",
+        "Second Owner",
+        "Test Drive Car",
+        "Third Owner"
+    ],
+    "test_mae": 121938.64
+}
